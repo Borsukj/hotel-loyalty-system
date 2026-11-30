@@ -14,14 +14,14 @@ public class Stay {
 
 
     //constructs
-    public Stay(int pointsEarned, Double totalAmount, String roomType, LocalDate checkOutDate, LocalDate checkInDate, Long memberId, Long id) {
-        this.pointsEarned = pointsEarned;
-        this.totalAmount = totalAmount;
-        this.roomType = roomType;
-        this.checkOutDate = checkOutDate;
-        this.checkInDate = checkInDate;
-        this.memberId = memberId;
+    public Stay(Long id, Long memberId, LocalDate checkInDate, LocalDate checkOutDate, String roomType, Double totalAmount, int pointsEarned) {
         this.id = id;
+        this.memberId = memberId;
+        this.checkInDate = checkInDate;
+        this.checkOutDate = checkOutDate;
+        this.roomType = roomType;
+        this.totalAmount = totalAmount;
+        this.pointsEarned = pointsEarned;
     }
 
     //getters & setters
