@@ -4,12 +4,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.Properties;
 
-/**
- * Loads database connection settings from the local db.properties file.
- *
- * Credentials are read from configuration rather than hard-coded
- * into the Java source files.
- */
 public class DbCredentials {
 
     private static final String URL;
@@ -45,29 +39,14 @@ public class DbCredentials {
         }
     }
 
-    /**
-     * Returns the configured JDBC database URL.
-     *
-     * @return the database connection URL
-     */
     public static String getUrl() {
         return URL;
     }
 
-    /**
-     * Returns the configured database username.
-     *
-     * @return the database username
-     */
     public static String getUser() {
         return USER;
     }
 
-    /**
-     * Returns the configured database password.
-     *
-     * @return the database password, which may be empty for local development
-     */
     public static String getPassword() {
         return PASSWORD;
     }
