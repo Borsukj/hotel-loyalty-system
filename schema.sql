@@ -36,17 +36,20 @@ CREATE TABLE  IF NOT EXISTS stays(
     CONSTRAINT fk_stays_member
         FOREIGN KEY (member_id) REFERENCES members(id)
         ON DELETE RESTRICT
+    CONSTRAINT chk_stays_total_amount CHECK (total_amount >= 0),
+    CONSTRAINT chk_stays_points_earned CHECK (points_earned >= 0),
+    CONSTRAINT chk_stays_dates CHECK (check_in_date > check_out_date)
 );
 
 -- Points transactions. Each belongs to one member.
 -- A member with transactions cannot be deleted: ON DELETE RESTRICT.
-CREATE TABLE IF NOT EXISTS transactions(
+CREATE TABLE IF NOT EXISTS points_transactions(
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
     member_id BIGINT NOT NULL,
     type ENUM('EARN', 'REDEEM') NOT NULL,
     description VARCHAR(255) NOT NULL,
     points INT NOT NULL,
-    transaction_date DATE NOT NULL),
+    transaction_date DATE NOT NULL,
     CONSTRAINT fk_transactions_member
         FOREIGN KEY (member_id) REFERENCES members(id)
         ON DELETE RESTRICT
