@@ -8,7 +8,7 @@ import java.math.RoundingMode;
  * Shared behaviour for all point earning rules.
  * Base rate = 10 points per £1 spent
  * Each subclass has a multiplier to apply to the base rate, and this class rounds down to the nearest whole number.
- * Rounded down: partial points are never rounded up
+ * Rounded down: partial points are never rounded up.
  */
 public abstract class AbstractPointsCalculator implements PointsCalculator {
     protected static final BigDecimal POINTS_PER_POUND = BigDecimal.valueOf(10);
