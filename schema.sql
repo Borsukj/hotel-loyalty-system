@@ -35,10 +35,10 @@ CREATE TABLE  IF NOT EXISTS stays(
     points_earned INT NOT NULL DEFAULT 0,
     CONSTRAINT fk_stays_member
         FOREIGN KEY (member_id) REFERENCES members(id)
-        ON DELETE RESTRICT
+        ON DELETE RESTRICT,
     CONSTRAINT chk_stays_total_amount CHECK (total_amount >= 0),
     CONSTRAINT chk_stays_points_earned CHECK (points_earned >= 0),
-    CONSTRAINT chk_stays_dates CHECK (check_in_date > check_out_date)
+    CONSTRAINT chk_stays_dates CHECK (check_out_date > check_in_date)
 );
 
 -- Points transactions. Each belongs to one member.
@@ -52,5 +52,6 @@ CREATE TABLE IF NOT EXISTS points_transactions(
     transaction_date DATE NOT NULL,
     CONSTRAINT fk_transactions_member
         FOREIGN KEY (member_id) REFERENCES members(id)
-        ON DELETE RESTRICT
+        ON DELETE RESTRICT,
+    CONSTRAINT chk_transaction_points CHECK (points >= 0)
 );
