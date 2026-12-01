@@ -1,4 +1,5 @@
 package customer_loyalty_program.points;
+
 import customer_loyalty_program.model.Stay;
 
 import java.math.BigDecimal;
@@ -6,7 +7,7 @@ import java.math.RoundingMode;
 
 /**
  * Shared behaviour for all point earning rules.
- * Base rate = 10 points per £1 spent
+ * Base rate = 10 points per £1 spent.
  * Each subclass has a multiplier to apply to the base rate, and this class rounds down to the nearest whole number.
  * Rounded down: partial points are never rounded up.
  */
@@ -16,15 +17,15 @@ public abstract class AbstractPointsCalculator implements PointsCalculator {
     /**
      * Returns the multiplier to apply to the base rate.
      *
-     * @return the multiplier where 1 is the standard rate/
+     * @return the multiplier where 1 is the standard rate.
      */
 
     protected abstract BigDecimal getMultiplier();
 
     @Override
-    public int calculatePoints(Stay stay) {
+    public final int calculatePoints(Stay stay) {
         if (stay == null || stay.getTotalAmount() == null) {
-            throw new IllegalArgumentException("Stay cannot be null");
+            throw new IllegalArgumentException("Stay or total amount cannot be null");
         }
         if (stay.getTotalAmount().signum() < 0) {
             throw new IllegalArgumentException("Total amount cannot be negative");
