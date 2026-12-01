@@ -1,5 +1,6 @@
 package customer_loyalty_program.model;
 
+import java.math.BigDecimal;
 import java.time.LocalDate;
 
 public class Stay {
@@ -9,12 +10,12 @@ public class Stay {
     private LocalDate checkInDate;
     private LocalDate checkOutDate;
     private String roomType;
-    private Double totalAmount;
+    private BigDecimal totalAmount;
     private int pointsEarned;
 
 
     //constructs
-    public Stay(Long id, Long memberId, LocalDate checkInDate, LocalDate checkOutDate, String roomType, Double totalAmount, int pointsEarned) {
+    public Stay(Long id, Long memberId, LocalDate checkInDate, LocalDate checkOutDate, String roomType, BigDecimal totalAmount, int pointsEarned) {
         this.id = id;
         this.memberId = memberId;
         this.checkInDate = checkInDate;
@@ -25,6 +26,8 @@ public class Stay {
     }
 
     //getters & setters
+
+
     public Long getId() {
         return id;
     }
@@ -65,11 +68,11 @@ public class Stay {
         this.roomType = roomType;
     }
 
-    public Double getTotalAmount() {
+    public BigDecimal getTotalAmount() {
         return totalAmount;
     }
 
-    public void setTotalAmount(Double totalAmount) {
+    public void setTotalAmount(BigDecimal totalAmount) {
         this.totalAmount = totalAmount;
     }
 
