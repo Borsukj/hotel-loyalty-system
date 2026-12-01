@@ -9,6 +9,10 @@ public class Reward {
 
     //constructors
 
+    //Required so Spring Boot can create the object.
+    public Reward(){
+    }
+
     public Reward(Long id, String name, String description, int pointsCost, boolean available) {
         this.id = id;
         this.name = name;
@@ -19,7 +23,6 @@ public class Reward {
 
 
     //getters & setters
-
     public Long getId() {
         return id;
     }

@@ -10,6 +10,11 @@ public class Member {
     private int pointsBalance;
 
     //constructors
+
+    //Required so Spring Boot can create the object.
+    public Member(){
+    }
+
     public Member(Long id, String firstName, String lastName, String email, String phoneNumber, int pointsBalance) {
         this.id = id;
         this.firstName = firstName;

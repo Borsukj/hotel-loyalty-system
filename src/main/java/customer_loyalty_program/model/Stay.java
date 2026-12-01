@@ -15,6 +15,10 @@ public class Stay {
 
 
     //constructs
+    //Required so Spring Boot can create the object.
+    public Stay(){
+    }
+
     public Stay(Long id, Long memberId, LocalDate checkInDate, LocalDate checkOutDate, String roomType, BigDecimal totalAmount, int pointsEarned) {
         this.id = id;
         this.memberId = memberId;
@@ -26,8 +30,6 @@ public class Stay {
     }
 
     //getters & setters
-
-
     public Long getId() {
         return id;
     }
