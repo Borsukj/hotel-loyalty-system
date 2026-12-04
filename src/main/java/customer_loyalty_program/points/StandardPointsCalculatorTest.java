@@ -34,6 +34,7 @@ class StandardPointsCalculatorTest {
 
     @Test
     void normalAmountGivesTenPointsPerPound() {
+        //£45.50 x 10 = 455
         assertEquals(455, calculator.calculatePoints(stayWithAmount("45.50")));
     }
 
