@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"customer_loyalty_program"},{"l":"customer_loyalty_program.database"},{"l":"customer_loyalty_program.model"},{"l":"customer_loyalty_program.points"},{"l":"customer_loyalty_program.repository"}];updateSearchResults();
