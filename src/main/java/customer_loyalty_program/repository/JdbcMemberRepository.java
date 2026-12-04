@@ -102,10 +102,14 @@ public class JdbcMemberRepository implements MemberRepository {
      *
      * @param member the member with its new values
      * @return true if the member was updated, false otherwise
+     * @throws IllegalArgumentException if the member is null
      */
 
     @Override
     public boolean update(Member member){
+        if (member == null) {
+            throw new IllegalArgumentException("Member and member id cannot be null");
+        }
         try (Connection connection = DbConnector.getConnection();
              PreparedStatement statement = connection.prepareStatement(UPDATE_SQL)) {
 
