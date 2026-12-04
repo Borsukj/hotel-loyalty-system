@@ -16,12 +16,14 @@ public class Member {
     private int pointsBalance;
 
     /**
+     * Creates a new member object.
      * Default constructor required for Spring Boot to create the object.
      */
     public Member(){
     }
 
     /**
+     * Creates a new member object with the given details.
      *
      * @param id the member's id
      * @param firstName the member's first name

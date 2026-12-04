@@ -107,7 +107,7 @@ public class JdbcMemberRepository implements MemberRepository {
 
     @Override
     public boolean update(Member member){
-        if (member == null) {
+        if (member == null || member.getId() == null) {
             throw new IllegalArgumentException("Member and member id cannot be null");
         }
         try (Connection connection = DbConnector.getConnection();
