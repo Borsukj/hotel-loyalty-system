@@ -2,6 +2,12 @@ package customer_loyalty_program.model;
 
 import java.time.LocalDate;
 
+/**
+ * Represents a transaction of points for a member.
+ * Holds the transaction's details such as the member's id, transaction type, points, transaction date and description.
+ * This is a plain data class and contains no business logic.
+ */
+
 public class PointsTransaction {
     private Long id;
     private Long memberId;

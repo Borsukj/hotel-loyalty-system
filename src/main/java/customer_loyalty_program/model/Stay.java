@@ -3,6 +3,12 @@ package customer_loyalty_program.model;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+/**
+ * Represents a stay at the hotel.
+ * Holds the stay's details such as the member's id, check-in and check-out dates, room type, total amount and points earned.
+ * This is a plain data class and contains no business logic.
+ */
+
 public class Stay {
 
     private Long id;

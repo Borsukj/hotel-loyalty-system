@@ -4,6 +4,11 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.Properties;
 
+/**
+ * Loads database configuration from db.properties when the class is first used.
+ * The real db.properties file is kept private and is not committed to GitHub.
+ */
+
 public class DbCredentials {
 
     private static final String URL;

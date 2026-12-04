@@ -1,5 +1,11 @@
 package customer_loyalty_program.model;
 
+/**
+ * Represents a reward that can be redeemed with points.
+ * Holds the reward's details such as the id, name, description, points cost and availability.
+ * This is a plain data class and contains no business logic.
+ */
+
 public class Reward {
     private Long id;
     private String name;

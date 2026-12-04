@@ -1,5 +1,18 @@
 package customer_loyalty_program.model;
 
+/**
+ * Represents a member of the hotel loyalty programme.
+ * Holds the member's contact details and current points balance.
+ * This is a plain data class and contains no business logic.
+ * 
+ * @param id the member's id
+ * @param firstName the member's first name
+ * @param lastName the member's last name
+ * @param email the member's email address
+ * @param phoneNumber the member's phone number
+ * @param pointsBalance the member's current points balance
+ */
+
 public class Member {
 
     private Long id;
