@@ -1,7 +1,6 @@
-package points;
+package customer_loyalty_program.points;
 
 import customer_loyalty_program.model.Stay;
-import customer_loyalty_program.points.StandardPointsCalculator;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.BeforeEach;
 
