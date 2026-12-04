@@ -44,14 +44,29 @@ public class DbCredentials {
         }
     }
 
+    /**
+     * Returns the database URL.
+     *
+     * @return the JDBC URL read from db.properties
+     */
     public static String getUrl() {
         return URL;
     }
 
+    /**
+     * Returns the database username.
+     *
+     * @return the username read from db.properties
+     */
     public static String getUser() {
         return USER;
     }
 
+    /**
+     * Returns the database password.
+     *
+     * @return the password read from db.properties
+     */
     public static String getPassword() {
         return PASSWORD;
     }

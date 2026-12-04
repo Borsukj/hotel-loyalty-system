@@ -10,6 +10,14 @@ import java.sql.SQLException;
  */
 public class DbConnector {
 
+    /**
+     * Opens a new connection to the database using the settings in DbCredentials.
+     * The caller must close the connection, ideally with try-with-resources.
+     *
+     * @return an open connection to the database
+     * @throws SQLException if the connection cannot be made
+     */
+
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(
                 DbCredentials.getUrl(),
