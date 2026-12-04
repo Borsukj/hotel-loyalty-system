@@ -41,7 +41,7 @@ class PointsCalculatorPolymorphismTest {
 
     @Test
     void bothCalculatorsArePointsCalculator(){
-        assertInstanceOf(PointsCalculator.class, standard);
-        assertInstanceOf(PointsCalculator.class, bonus);
+        assertInstanceOf(AbstractPointsCalculator.class, standard);
+        assertInstanceOf(AbstractPointsCalculator.class, bonus);
     }
 }

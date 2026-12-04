@@ -10,7 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 /**
- * Tests for the StandardPointsCalculator class.
+ * Tests for the BonusPointsCalculator class.
  * 20 points per £1, rounded down.
  */
 
@@ -32,13 +32,13 @@ class BonusPointsCalculatorTest {
     }
 
     @Test
-    void BonusAmountGivesTwentyPointsPerPound() {
+    void bonusAmountGivesTwentyPointsPerPound() {
         //£45.50 x 20 = 910
         assertEquals(910, calculator.calculatePoints(stayWithAmount("45.50")));
     }
 
     @Test
-    void ZeroAmountGivesZeroPoints() {
+    void zeroAmountGivesZeroPoints() {
         assertEquals(0, calculator.calculatePoints(stayWithAmount("0")));
     }
 
