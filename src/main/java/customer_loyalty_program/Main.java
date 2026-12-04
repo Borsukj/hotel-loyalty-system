@@ -9,10 +9,8 @@ import java.sql.Connection;
 import java.sql.SQLException;
 
 /**
- * Temporary demo that runs each memberRepository operation and prints the result.
+ * Temporary demo that runs each MemberRepository operation and prints the result.
  */
-
-
 public class Main {
 
     public static void main(String[] args){
@@ -21,13 +19,14 @@ public class Main {
             System.out.println("Connected to database successfully");
         } catch (SQLException e) {
             e.printStackTrace();
+            return;
         }
 
         MemberRepository repository = new JdbcMemberRepository();
 
         //1. Create. The email includes the time as email must be unique.
-        Member member = new Member(null, "Ada", "Lovelace",
-                "ada." + System.currentTimeMillis() + "@example.com", "07000000001", 0);
+        Member member = new Member(null, "Jakub", "Borsuk",
+                "jakub." + System.currentTimeMillis() + "@example.com", "07000000001", 0);
         repository.create(member);
         System.out.println("1. Created member with id: " + member.getId());
 

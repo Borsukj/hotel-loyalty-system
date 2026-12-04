@@ -7,7 +7,7 @@ import java.util.Optional;
 
 /**
  * Defines the interface for managing members.
- * Provides methods for adding, updating, and retrieving members.
+ * Provides methods for adding, updating, retrieving and deleting members.
  */
 
 public interface MemberRepository {
